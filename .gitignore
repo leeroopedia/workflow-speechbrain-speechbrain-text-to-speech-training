@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+dist/
+build/
+*.so
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Training outputs
+results/
+checkpoints/
+*.ckpt
+*.pt
+*.pth
+
+# Data and embeddings
+*.pickle
+*.pkl
+*.json
+!config/**/*.json
+
+# Audio files
+*.wav
+*.mp3
+*.flac
+
+# Logs
+*.log
+tensorboard/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary
+tmpdir_vocoder_*/
+tmp/

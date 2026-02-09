@@ -1,0 +1,5 @@
+speechbrain>=1.0.0
+torch>=2.0.0
+torchaudio>=2.0.0
+hyperpyyaml>=1.2.0
+tqdm>=4.60.0
